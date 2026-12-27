@@ -23,7 +23,7 @@
     "@ekscss/build-tools": "workspace:*",
     "ekscss": "workspace:*",
     "esbuild": "0.28.2",
-    "svelte": "5.57.2"
+    "svelte": "5.63.0"
   },
   "peerDependencies": {
     "ekscss": "workspace:^",
